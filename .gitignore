@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+.venv
+
+# Sistema
+.DS_Store
+.vscode/
+
+# Artefactos (Tus PDFs generados)
+output/*.pdf
